@@ -1,2 +1,5 @@
 # remove venv files
 .venv/
+
+# hide secrets
+.env

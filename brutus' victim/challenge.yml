@@ -1,0 +1,64 @@
+# This file represents the base specification of your challenge. It is used by
+# other tools to install and deploy your challenge.
+
+# Required sections
+name: "brutus' 2nd victim"
+author: "Joseph"
+category: category
+description: No files required for this one... YSJCS{egbct-ujkhv}
+attribution: Written by [author](https://ctfd.io)
+value: 30
+type: standard
+
+# Flags specify answers that your challenge use. You should generally provide at least one.
+# Can be removed if unused
+# Accepts strings or dictionaries of CTFd API data
+flags:
+    # A static case sensitive flag
+    - YSJCS{cezar-shift}
+
+# Hints are used to give players a way to buy or have suggestions. They are not
+# required but can be nice.
+# Can be removed if unused
+# Accepts dictionaries or strings
+hints:
+    - title: Hint-1
+      content: This is a cezar shift cypher
+      cost: 15
+    - title: Hint-2
+      content: to decode shift left by 2, use an online cezar shift tool to help
+      cost: 5
+      requirements:
+        - Hint-1
+
+# Requirements are used to make a challenge require another challenge to be
+# solved before being available.
+# Can be removed if unused
+# Accepts challenge names as strings or challenge IDs as integers
+requirements:
+    - "readme"
+
+# The following format for requirements can also be used. This format can also
+# support the "anonymize" flag, which will display the challenge but with all 
+# the challenge information anonymized if it is not unlocked yet.
+#requirements:
+#    prerequisites:
+#        - "Warmup"
+#        - "Are you alive"
+#    anonymize: true
+
+# The next is used to display a next recommended challenge to a user when 
+# the user correctly answers the current challenge.
+# Can be removed if unused
+# Accepts a challenge name as a string, a challenge ID as an integer, or null
+# if you want to remove or disable it.
+next: null
+
+# The state of the challenge.
+# If the field is omitted, the challenge is visible by default.
+# If provided, the field can take one of two values: hidden, visible.
+state: hidden
+
+# Specifies what version of the challenge specification was used.
+# Subject to change until ctfcli v1.0.0
+version: "0.1"
